@@ -11,7 +11,7 @@ app.use(express.json());
 export const httpServer=http.createServer(app);
 export const io=new Server(httpServer,{
   cors:{
-    origin:process.env.Front_url,
+    origin:process.env.FRONTEND_URL,
     credentials:true
   },
   maxHttpBufferSize:6*1024*1024
